@@ -1,0 +1,11 @@
+version = "2.0"
+
+[sink_group]
+name = "all"
+rule = ["/*"]
+parallel = 2
+
+[[sink_group.sinks]]
+name = "main"
+connect = "file_json_sink"
+params = { file = "out.json" }

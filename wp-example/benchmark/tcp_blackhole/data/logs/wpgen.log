@@ -1,0 +1,42 @@
+2026-03-25 15:02:19.894261000 [INFO ] [ctrl   ] wpgen out sink resolved: kind=tcp, params={"addr": String("127.0.0.1"), "framing": String("line"), "max_backoff": Bool(true), "port": Number(19001)}
+2026-03-25 15:02:19.894335000 [INFO ] [ctrl   ] wpgen.sample: rule_root='../models/wpl/mixed', find_name='sample.dat', parallel=4, total_line=Some(100), gen_speed=0, stat_sec=10, env: WF_GEN_BATCH=(unset), WF_GEN_UNIT_SIZE=(unset)
+2026-03-25 15:02:19.894348000 [INFO ] [ctrl   ] run_sample_direct: rule_root='../models/wpl/mixed', find_name='sample.dat', parallel=4, total_line=Some(100)
+2026-03-25 15:02:19.894352000 [INFO ] [ctrl   ] find conf files in: ../models/wpl/mixed
+2026-03-25 15:02:19.894396000 [INFO ] [ctrl   ] run_sample_direct: found 1 files
+2026-03-25 15:02:19.895131000 [INFO ] [ctrl   ] run_sample_direct: loaded 7 sample lines
+2026-03-25 15:02:19.895151000 [INFO ] [ctrl   ] run_sample_direct: speed_profile=Constant(0), base_speed=0
+2026-03-25 15:02:19.895189000 [INFO ] [ctrl   ] monitor proc start: stat_sec=10, stat_print=false
+2026-03-25 15:02:19.895254000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:02:19.895259000 [INFO ] [ctrl   ] monitor loop started (stat_sec=10, stat_print=false)
+2026-03-25 15:02:19.895364000 [INFO ] [wp_core_connectors::sinks::tcp] tcp sink connected: target=127.0.0.1:19001
+2026-03-25 15:02:19.895420000 [INFO ] [orion_error::core::context] suc! build-sink-instance: 
+call context:
+	sink_name : gen_out
+	sink_kind : tcp
+
+2026-03-25 15:02:19.895444000 [INFO ] [ctrl   ] run_sample_direct: spawn pipeline 0 (shared_total=Some(100))
+2026-03-25 15:02:19.895630000 [INFO ] [wp_core_connectors::sinks::tcp] tcp sink first-send: framing=Line msg_len=239 preview='180.57.30.148 - - [21/Jan/2025:01:40:02 +0800] "GET /nginx-logo.'
+2026-03-25 15:02:19.895748000 [INFO ] [wp_core_connectors::sinks::tcp] tcp sink connected: target=127.0.0.1:19001
+2026-03-25 15:02:19.895762000 [INFO ] [orion_error::core::context] suc! build-sink-instance: 
+call context:
+	sink_name : gen_out
+	sink_kind : tcp
+
+2026-03-25 15:02:19.895773000 [INFO ] [ctrl   ] run_sample_direct: spawn pipeline 1 (shared_total=Some(100))
+2026-03-25 15:02:19.895934000 [INFO ] [wp_core_connectors::sinks::tcp] tcp sink connected: target=127.0.0.1:19001
+2026-03-25 15:02:19.895945000 [INFO ] [orion_error::core::context] suc! build-sink-instance: 
+call context:
+	sink_name : gen_out
+	sink_kind : tcp
+
+2026-03-25 15:02:19.895949000 [INFO ] [ctrl   ] run_sample_direct: spawn pipeline 2 (shared_total=Some(100))
+2026-03-25 15:02:19.896050000 [INFO ] [wp_core_connectors::sinks::tcp] tcp sink connected: target=127.0.0.1:19001
+2026-03-25 15:02:19.896112000 [INFO ] [orion_error::core::context] suc! build-sink-instance: 
+call context:
+	sink_name : gen_out
+	sink_kind : tcp
+
+2026-03-25 15:02:19.896127000 [INFO ] [ctrl   ] run_sample_direct: spawn pipeline 3 (shared_total=Some(100))
+2026-03-25 15:02:19.896248000 [INFO ] [ctrl   ] run_sample_direct: all pipelines finished
+2026-03-25 15:02:19.896270000 [INFO ] [ctrl   ] run_sample_direct: summary generated=100 lines, elapsed=1 ms, parallel=4 
+2026-03-25 15:02:21.899192000 [INFO ] [ctrl   ] wpgen.sample: completed

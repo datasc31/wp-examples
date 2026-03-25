@@ -1,0 +1,12 @@
+Warp Parse CLI
+
+Usage: wparse <COMMAND>
+
+Commands:
+  daemon  Run engine in daemon mode (alias of `work --run-mode=daemon`) [aliases: deamon]
+  batch   Run engine in batch mode (alias of `work --batch`)
+  help    Print this message or the help of the given subcommand(s)
+
+Options:
+  -h, --help     Print help
+  -V, --version  Print version

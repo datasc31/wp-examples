@@ -1,0 +1,297 @@
+2026-03-25 15:31:44.379359000 [INFO ] [ctrl   ] log conf: level: warn,ctrl=info,launch=info,mtrc=info
+output: File
+path: Some("./data/logs/")
+ 
+2026-03-25 15:31:44.379427000 [WARN ] [wp_core_connectors::registry] duplicate sink factory registration ignored: kind='arrow-file' existing=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:11 new=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:11
+2026-03-25 15:31:44.379433000 [WARN ] [wp_core_connectors::registry] duplicate sink factory registration ignored: kind='arrow-ipc' existing=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:12 new=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:12
+2026-03-25 15:31:44.379436000 [WARN ] [wp_core_connectors::registry] duplicate sink factory registration ignored: kind='blackhole' existing=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:13 new=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:13
+2026-03-25 15:31:44.379440000 [WARN ] [wp_core_connectors::registry] duplicate sink factory registration ignored: kind='file' existing=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:14 new=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:14
+2026-03-25 15:31:44.379443000 [WARN ] [wp_core_connectors::registry] duplicate sink factory registration ignored: kind='syslog' existing=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:15 new=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:15
+2026-03-25 15:31:44.379445000 [WARN ] [wp_core_connectors::registry] duplicate sink factory registration ignored: kind='tcp' existing=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:16 new=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:16
+2026-03-25 15:31:44.379448000 [WARN ] [wp_core_connectors::registry] duplicate sink factory registration ignored: kind='test_rescue' existing=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:17 new=/Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/src/sinks/builtin_factories.rs:17
+2026-03-25 15:31:44.379451000 [WARN ] [wp_core_connectors::registry] duplicate source factory registration ignored: kind='syslog' existing=/Users/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wp-core-connectors-0.1.2/src/sources/syslog/mod.rs:48 new=/Users/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wp-core-connectors-0.1.2/src/sources/syslog/mod.rs:48
+2026-03-25 15:31:44.379454000 [WARN ] [wp_core_connectors::registry] duplicate source factory registration ignored: kind='tcp' existing=/Users/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wp-core-connectors-0.1.2/src/sources/tcp/factory.rs:113 new=/Users/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wp-core-connectors-0.1.2/src/sources/tcp/factory.rs:113
+2026-03-25 15:31:44.379458000 [WARN ] [wp_core_connectors::registry] duplicate source factory registration ignored: kind='file' existing=/Users/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wp-core-connectors-0.1.2/src/sources/file/factory.rs:220 new=/Users/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wp-core-connectors-0.1.2/src/sources/file/factory.rs:220
+2026-03-25 15:31:44.379465000 [INFO ] [ctrl   ] version 0.21.1 (branch , commit 6e69b74c, built 2026-03-24T09:56:00Z via rustc 1.94.0 (4a4ef493e 2026-03-02))
+2026-03-25 15:31:44.379470000 [INFO ] [ctrl   ] enterprise control plane disabled (feature 'enterprise-backend' not enabled)
+2026-03-25 15:31:44.379643000 [INFO ] [ctrl   ] build engine with run_mode=Batch, parallel=2, line_max=None
+2026-03-25 15:31:44.379667000 [INFO ] [ctrl   ] semantic dict: use builtin (missing or disabled external config)
+2026-03-25 15:31:44.379670000 [WARN ] [ctrl   ] knowdb config not found at /Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/project/models/knowledge/knowdb.toml; skip knowdb init
+2026-03-25 15:31:44.380098000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : default/default_output
+	kind : blackhole
+: validate suc!
+2026-03-25 15:31:44.380101000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : default/default_output
+	kind : blackhole
+
+2026-03-25 15:31:44.380106000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : error/error_output
+	kind : file
+: validate suc!
+2026-03-25 15:31:44.380108000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : error/error_output
+	kind : file
+
+2026-03-25 15:31:44.380111000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : miss/miss_output
+	kind : file
+: validate suc!
+2026-03-25 15:31:44.380113000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : miss/miss_output
+	kind : file
+
+2026-03-25 15:31:44.380116000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : monitor/monitor_output
+	kind : file
+: validate suc!
+2026-03-25 15:31:44.380117000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : monitor/monitor_output
+	kind : file
+
+2026-03-25 15:31:44.380120000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : residue/residue_output
+	kind : file
+: validate suc!
+2026-03-25 15:31:44.380122000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : residue/residue_output
+	kind : file
+
+2026-03-25 15:31:44.380158000 [INFO ] [ctrl   ] create sink:default/default_output batch_size=128
+2026-03-25 15:31:44.380299000 [INFO ] [ctrl   ] create sink:residue/residue_output batch_size=1
+2026-03-25 15:31:44.380366000 [INFO ] [ctrl   ] create sink:miss/miss_output batch_size=1
+2026-03-25 15:31:44.380425000 [INFO ] [ctrl   ] create sink:error/error_output batch_size=1
+2026-03-25 15:31:44.380482000 [INFO ] [ctrl   ] create sink:monitor/monitor_output batch_size=1
+2026-03-25 15:31:44.380657000 [INFO ] [ctrl   ] load all wpl code beg...
+2026-03-25 15:31:44.380664000 [INFO ] [ctrl   ] find conf files in: /Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl
+2026-03-25 15:31:44.380765000 [INFO ] [ctrl   ] load conf file: "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl/apt/parse.wpl"
+2026-03-25 15:31:44.380786000 [INFO ] [ctrl   ] load conf file: "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl/aws/parse.wpl"
+2026-03-25 15:31:44.380802000 [INFO ] [ctrl   ] load conf file: "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl/firewall/parse.wpl"
+2026-03-25 15:31:44.380816000 [INFO ] [ctrl   ] load conf file: "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl/nginx/parse.wpl"
+2026-03-25 15:31:44.380873000 [INFO ] [ctrl   ] success load & parse code : "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl/apt/parse.wpl"
+2026-03-25 15:31:44.380890000 [INFO ] [ctrl   ] success load & parse code : "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl/aws/parse.wpl"
+2026-03-25 15:31:44.380896000 [INFO ] [ctrl   ] success load & parse code : "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl/firewall/parse.wpl"
+2026-03-25 15:31:44.380902000 [INFO ] [ctrl   ] success load & parse code : "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/wpl/nginx/parse.wpl"
+2026-03-25 15:31:44.380909000 [INFO ] [ctrl   ] load all wpl code end
+2026-03-25 15:31:44.380912000 [INFO ] [ctrl   ] load all oml model
+2026-03-25 15:31:44.380918000 [INFO ] [ctrl   ] find conf files in: /Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/oml
+2026-03-25 15:31:44.380956000 [INFO ] [ctrl   ] load conf file: "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/oml/apt.oml"
+2026-03-25 15:31:44.380974000 [INFO ] [ctrl   ] load conf file: "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/oml/aws.oml"
+2026-03-25 15:31:44.380988000 [INFO ] [ctrl   ] load conf file: "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/oml/firewall.oml"
+2026-03-25 15:31:44.381002000 [INFO ] [ctrl   ] load conf file: "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/models/oml/nginx.oml"
+2026-03-25 15:31:44.381370000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : all/out_a
+	kind : file
+: validate suc!
+2026-03-25 15:31:44.381373000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : all/out_a
+	kind : file
+
+2026-03-25 15:31:44.381378000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : all/out_b
+	kind : file
+: validate suc!
+2026-03-25 15:31:44.381380000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : all/out_b
+	kind : file
+
+2026-03-25 15:31:44.381383000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : all/out_c
+	kind : file
+: validate suc!
+2026-03-25 15:31:44.381385000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : all/out_c
+	kind : file
+
+2026-03-25 15:31:44.381387000 [WARN ] [ctrl   ] validate sink conf: 
+call context:
+	name : all/out_d
+	kind : file
+: validate suc!
+2026-03-25 15:31:44.381389000 [INFO ] [ctrl   ] suc! validate sink conf: 
+call context:
+	name : all/out_d
+	kind : file
+
+2026-03-25 15:31:44.381412000 [INFO ] [ctrl   ] init SinkGroup: all
+2026-03-25 15:31:44.381416000 [INFO ] [ctrl   ] alloc sink res : sink all 
+2026-03-25 15:31:44.381489000 [INFO ] [ctrl   ] create sink:all/out_a batch_size=1024
+2026-03-25 15:31:44.381552000 [INFO ] [ctrl   ] create sink:all/out_b batch_size=1024
+2026-03-25 15:31:44.381606000 [INFO ] [ctrl   ] create sink:all/out_c batch_size=1024
+2026-03-25 15:31:44.381658000 [INFO ] [ctrl   ] create sink:all/out_d batch_size=1024
+2026-03-25 15:31:44.381662000 [INFO ] [ctrl   ] alloc sink res : sink all 
+2026-03-25 15:31:44.381713000 [INFO ] [ctrl   ] create sink:all/out_a batch_size=1024
+2026-03-25 15:31:44.381767000 [INFO ] [ctrl   ] create sink:all/out_b batch_size=1024
+2026-03-25 15:31:44.381818000 [INFO ] [ctrl   ] create sink:all/out_c batch_size=1024
+2026-03-25 15:31:44.381870000 [INFO ] [ctrl   ] create sink:all/out_d batch_size=1024
+2026-03-25 15:31:44.381874000 [INFO ] [ctrl   ] alloc sink res : sink all 
+2026-03-25 15:31:44.381925000 [INFO ] [ctrl   ] create sink:all/out_a batch_size=1024
+2026-03-25 15:31:44.381979000 [INFO ] [ctrl   ] create sink:all/out_b batch_size=1024
+2026-03-25 15:31:44.382029000 [INFO ] [ctrl   ] create sink:all/out_c batch_size=1024
+2026-03-25 15:31:44.382079000 [INFO ] [ctrl   ] create sink:all/out_d batch_size=1024
+2026-03-25 15:31:44.382082000 [INFO ] [ctrl   ] alloc sink res : sink all 
+2026-03-25 15:31:44.382132000 [INFO ] [ctrl   ] create sink:all/out_a batch_size=1024
+2026-03-25 15:31:44.382188000 [INFO ] [ctrl   ] create sink:all/out_b batch_size=1024
+2026-03-25 15:31:44.382242000 [INFO ] [ctrl   ] create sink:all/out_c batch_size=1024
+2026-03-25 15:31:44.382309000 [INFO ] [ctrl   ] create sink:all/out_d batch_size=1024
+2026-03-25 15:31:44.382356000 [INFO ] [ctrl   ] alloc parse res : wpl rule /apt//apt  
+2026-03-25 15:31:44.382362000 [INFO ] [ctrl   ] alloc parse res : rule /apt//apt  sink agent: all
+2026-03-25 15:31:44.382364000 [INFO ] [ctrl   ] alloc parse res : rule /apt//apt  sink agent: all
+2026-03-25 15:31:44.382367000 [INFO ] [ctrl   ] alloc parse res : rule /apt//apt  sink agent: all
+2026-03-25 15:31:44.382369000 [INFO ] [ctrl   ] alloc parse res : rule /apt//apt  sink agent: all
+2026-03-25 15:31:44.382390000 [INFO ] [ctrl   ] alloc parse res : wpl rule /aws//aws  
+2026-03-25 15:31:44.382393000 [INFO ] [ctrl   ] alloc parse res : rule /aws//aws  sink agent: all
+2026-03-25 15:31:44.382396000 [INFO ] [ctrl   ] alloc parse res : rule /aws//aws  sink agent: all
+2026-03-25 15:31:44.382398000 [INFO ] [ctrl   ] alloc parse res : rule /aws//aws  sink agent: all
+2026-03-25 15:31:44.382402000 [INFO ] [ctrl   ] alloc parse res : rule /aws//aws  sink agent: all
+2026-03-25 15:31:44.382407000 [INFO ] [ctrl   ] alloc parse res : wpl rule /Firewall//Firewall  
+2026-03-25 15:31:44.382410000 [INFO ] [ctrl   ] alloc parse res : rule /Firewall//Firewall  sink agent: all
+2026-03-25 15:31:44.382413000 [INFO ] [ctrl   ] alloc parse res : rule /Firewall//Firewall  sink agent: all
+2026-03-25 15:31:44.382416000 [INFO ] [ctrl   ] alloc parse res : rule /Firewall//Firewall  sink agent: all
+2026-03-25 15:31:44.382418000 [INFO ] [ctrl   ] alloc parse res : rule /Firewall//Firewall  sink agent: all
+2026-03-25 15:31:44.382424000 [INFO ] [ctrl   ] alloc parse res : wpl rule /nginx//nginx  
+2026-03-25 15:31:44.382427000 [INFO ] [ctrl   ] alloc parse res : rule /nginx//nginx  sink agent: all
+2026-03-25 15:31:44.382430000 [INFO ] [ctrl   ] alloc parse res : rule /nginx//nginx  sink agent: all
+2026-03-25 15:31:44.382433000 [INFO ] [ctrl   ] alloc parse res : rule /nginx//nginx  sink agent: all
+2026-03-25 15:31:44.382435000 [INFO ] [ctrl   ] alloc parse res : rule /nginx//nginx  sink agent: all
+2026-03-25 15:31:44.382510000 [INFO ] [ctrl   ] save data file suc : /Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case06/.work/project/.run/rule_mapping.dat 
+2026-03-25 15:31:44.382536000 [INFO ] [ctrl   ] start warp-service: run_mode=batch, parallel=2, line_max=None, reload_timeout_ms=10000
+2026-03-25 15:31:44.382539000 [INFO ] [ctrl   ] semantic analysis: disabled
+2026-03-25 15:31:44.382548000 [INFO ] [ctrl   ] 数据源配置统计: V2源=1个, 接受器(来自V2)=0个
+2026-03-25 15:31:44.382551000 [INFO ] [ctrl   ] run-mode=batch: 跳过启动接受器任务
+2026-03-25 15:31:44.382555000 [INFO ] [ctrl   ] start 2 parallel to parse (frames)
+2026-03-25 15:31:44.382573000 [INFO ] [ctrl   ] monitor proc start: stat_sec=1, stat_print=true
+2026-03-25 15:31:44.382625000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.382628000 [INFO ] [ctrl   ] monitor loop started (stat_sec=1, stat_print=true)
+2026-03-25 15:31:44.382646000 [INFO ] [ctrl   ] actor(wparse-parse) work start
+2026-03-25 15:31:44.382749000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.382752000 [INFO ] [ctrl   ] actor(wparse-parse) work start
+2026-03-25 15:31:44.382805000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.382808000 [WARN ] [ctrl   ] no knowdb handler for all 
+2026-03-25 15:31:44.382912000 [INFO ] [ctrl   ] spawn tokio Sink Group all batch_size=1024 batch_timeout_ms=300
+2026-03-25 15:31:44.382927000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.382937000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.383002000 [WARN ] [ctrl   ] parse engine pipelin cnt: 4
+2026-03-25 15:31:44.383010000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.383060000 [WARN ] [ctrl   ] parse engine pipelin cnt: 4
+2026-03-25 15:31:44.383080000 [WARN ] [ctrl   ] no knowdb handler for all 
+2026-03-25 15:31:44.383117000 [INFO ] [ctrl   ] spawn tokio Sink Group all batch_size=1024 batch_timeout_ms=300
+2026-03-25 15:31:44.383121000 [WARN ] [ctrl   ] no knowdb handler for all 
+2026-03-25 15:31:44.383186000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.383192000 [WARN ] [ctrl   ] no knowdb handler for all 
+2026-03-25 15:31:44.383246000 [INFO ] [ctrl   ] spawn tokio Sink Group all batch_size=1024 batch_timeout_ms=300
+2026-03-25 15:31:44.383250000 [INFO ] [ctrl   ] spawn tokio Sink Group all batch_size=1024 batch_timeout_ms=300
+2026-03-25 15:31:44.383260000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.383263000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.483387000 [INFO ] [ctrl   ] 启动数据收集(Frame)： 1个数据源
+2026-03-25 15:31:44.483409000 [INFO ] [ctrl   ] spawning picker for source 'file_1' (line_max=None, speed_limit=0)
+2026-03-25 15:31:44.483418000 [WARN ] [ctrl   ] engine started!
+2026-03-25 15:31:44.483505000 [INFO ] [ctrl   ] 启动数据源 picker(Frame): file_1
+2026-03-25 15:31:44.483557000 [INFO ] [ctrl   ] Starting data source 'file_1'
+2026-03-25 15:31:44.483603000 [INFO ] [ctrl   ] Data source 'file_1' started (speed_limit=None, max_count=None)
+2026-03-25 15:31:44.483623000 [INFO ] [ctrl   ] speed: unlimited (no wait)
+2026-03-25 15:31:44.483627000 [WARN ] [ctrl   ] actor:file_1-picker 0
+2026-03-25 15:31:44.483829000 [WARN ] [data   ] blocking receive error from source 'file_1': [101] eof (pending_cnt=1)
+2026-03-25 15:31:44.483859000 [WARN ] [data   ] blocking receive error from source 'file_1': [101] eof (pending_cnt=0)
+2026-03-25 15:31:44.483865000 [INFO ] [ctrl   ] file_1-picker round status=Terminal (pending_cnt=0, send_cnt=0)
+2026-03-25 15:31:44.483872000 [INFO ] [ctrl   ] Closing data source 'file_1'
+2026-03-25 15:31:44.483874000 [INFO ] [ctrl   ] file_1-picker dispatch loop exited (max_line=None, total_pending=0)
+2026-03-25 15:31:44.483887000 [INFO ] [ctrl   ] 数据源 'file_1' picker 正常结束
+2026-03-25 15:31:44.495870000 [INFO ] [ctrl   ] exit-policy Batch: enter quiescing (trigger=RoleFinished(Picker))
+2026-03-25 15:31:44.495886000 [INFO ] [ctrl   ] data channel closed; parser loop exits
+2026-03-25 15:31:44.495892000 [INFO ] [ctrl   ] engine proc frames end: total 7
+2026-03-25 15:31:44.495897000 [INFO ] [ctrl   ] data channel closed; parser loop exits
+2026-03-25 15:31:44.495910000 [INFO ] [ctrl   ] engine proc frames end: total 0
+2026-03-25 15:31:44.495914000 [INFO ] [ctrl   ] actor(wparse-parse) work end
+2026-03-25 15:31:44.495930000 [INFO ] [ctrl   ] actor(wparse-parse) work end
+2026-03-25 15:31:44.508906000 [INFO ] [ctrl   ] exit-policy Batch: enter stopping (trigger=RoleFinished(Parser))
+2026-03-25 15:31:44.508921000 [INFO ] [ctrl   ] picker broadcast cmd :Isolate
+2026-03-25 15:31:44.508930000 [INFO ] [ctrl   ] wpl-parse broadcast cmd :Isolate
+2026-03-25 15:31:44.508935000 [INFO ] [ctrl   ] amt broadcast cmd :Isolate
+2026-03-25 15:31:44.508939000 [INFO ] [ctrl   ] oml-sink broadcast cmd :Isolate
+2026-03-25 15:31:44.508945000 [INFO ] [ctrl   ] infra broadcast cmd :Isolate
+2026-03-25 15:31:44.508948000 [INFO ] [ctrl   ] monitor broadcast cmd :Isolate
+2026-03-25 15:31:44.508952000 [INFO ] [ctrl   ] picker broadcast cmd :Stop(Immediate) 
+2026-03-25 15:31:44.508954000 [INFO ] [ctrl   ] work-sink:all                  update cmd: CtrlCmd::Alone 
+2026-03-25 15:31:44.508966000 [INFO ] [ctrl   ] picker group routines end
+2026-03-25 15:31:44.508971000 [INFO ] [ctrl   ] role group Picker(picker) await end!
+2026-03-25 15:31:44.508975000 [INFO ] [ctrl   ] wpl-parse broadcast cmd :Stop(Immediate) 
+2026-03-25 15:31:44.508980000 [INFO ] [ctrl   ] infra sinks  update cmd: CtrlCmd::Alone 
+2026-03-25 15:31:44.508988000 [INFO ] [ctrl   ] monitor recv cmd: CtrlCmd::Alone
+2026-03-25 15:31:44.508995000 [INFO ] [ctrl   ] monitor update cmd: CtrlCmd::Alone 
+2026-03-25 15:31:44.508999000 [INFO ] [ctrl   ] work-sink:all                  update cmd: CtrlCmd::Alone 
+2026-03-25 15:31:44.509007000 [INFO ] [ctrl   ] wpl-parse group routines end
+2026-03-25 15:31:44.509011000 [INFO ] [ctrl   ] role group Parser(wpl-parse) await end!
+2026-03-25 15:31:44.509014000 [INFO ] [ctrl   ] amt broadcast cmd :Stop(Immediate) 
+2026-03-25 15:31:44.509016000 [INFO ] [ctrl   ] work-sink:all                  update cmd: CtrlCmd::Alone 
+2026-03-25 15:31:44.509025000 [INFO ] [ctrl   ] amt group routines [0] wait... 
+2026-03-25 15:31:44.509034000 [INFO ] [ctrl   ] work-sink:all                  update cmd: CtrlCmd::Alone 
+2026-03-25 15:31:44.521984000 [INFO ] [ctrl   ] maintainer Recv cmd : Isolate
+2026-03-25 15:31:44.585471000 [INFO ] [ctrl   ] maintainer Recv cmd : Stop(Immediate)
+2026-03-25 15:31:44.585492000 [INFO ] [ctrl   ] routine cmd stop 
+2026-03-25 15:31:44.585518000 [INFO ] [ctrl   ] amt group routines end
+2026-03-25 15:31:44.585525000 [INFO ] [ctrl   ] role group Maintainer(amt) await end!
+2026-03-25 15:31:44.585528000 [INFO ] [ctrl   ] oml-sink broadcast cmd :Stop(Immediate) 
+2026-03-25 15:31:44.585532000 [INFO ] [ctrl   ] oml-sink group routines [0] wait... 
+2026-03-25 15:31:44.585539000 [INFO ] [ctrl   ] work-sink:all                  update cmd: CtrlCmd::Stop(StopNow) 
+2026-03-25 15:31:44.585544000 [INFO ] [ctrl   ] routine cmd stop 
+2026-03-25 15:31:44.585546000 [INFO ] [ctrl   ] all enter draining state
+2026-03-25 15:31:44.585548000 [INFO ] [ctrl   ] all drain complete
+2026-03-25 15:31:44.585551000 [INFO ] [ctrl   ] work-sink:all                  update cmd: CtrlCmd::Stop(StopNow) 
+2026-03-25 15:31:44.585558000 [INFO ] [ctrl   ] work-sink:all                  update cmd: CtrlCmd::Stop(StopNow) 
+2026-03-25 15:31:44.585564000 [INFO ] [ctrl   ] routine cmd stop 
+2026-03-25 15:31:44.585569000 [INFO ] [ctrl   ] all enter draining state
+2026-03-25 15:31:44.585573000 [INFO ] [ctrl   ] all drain complete
+2026-03-25 15:31:44.585577000 [INFO ] [ctrl   ] routine cmd stop 
+2026-03-25 15:31:44.585581000 [INFO ] [ctrl   ] all enter draining state
+2026-03-25 15:31:44.585584000 [INFO ] [ctrl   ] all drain complete
+2026-03-25 15:31:44.585638000 [INFO ] [ctrl   ] work-sink:all                  update cmd: CtrlCmd::Stop(StopNow) 
+2026-03-25 15:31:44.585655000 [INFO ] [ctrl   ] routine cmd stop 
+2026-03-25 15:31:44.585657000 [INFO ] [ctrl   ] all enter draining state
+2026-03-25 15:31:44.585659000 [INFO ] [ctrl   ] all drain complete
+2026-03-25 15:31:44.598909000 [INFO ] [ctrl   ] all async sinks proc end
+2026-03-25 15:31:44.599289000 [INFO ] [ctrl   ] all async sinks proc end
+2026-03-25 15:31:44.599358000 [INFO ] [ctrl   ] oml-sink group routines [2] wait... 
+2026-03-25 15:31:44.602863000 [INFO ] [ctrl   ] all async sinks proc end
+2026-03-25 15:31:44.602904000 [INFO ] [ctrl   ] oml-sink group routines [3] wait... 
+2026-03-25 15:31:44.609463000 [INFO ] [ctrl   ] all async sinks proc end
+2026-03-25 15:31:44.609538000 [INFO ] [ctrl   ] oml-sink group routines end
+2026-03-25 15:31:44.609544000 [INFO ] [ctrl   ] role group Sink(oml-sink) await end!
+2026-03-25 15:31:44.609548000 [INFO ] [ctrl   ] infra broadcast cmd :Stop(Immediate) 
+2026-03-25 15:31:44.609552000 [INFO ] [ctrl   ] infra group routines [0] wait... 
+2026-03-25 15:31:44.609558000 [INFO ] [ctrl   ] infra sinks  update cmd: CtrlCmd::Stop(StopNow) 
+2026-03-25 15:31:44.609562000 [INFO ] [ctrl   ] routine cmd stop 
+2026-03-25 15:31:44.609564000 [INFO ] [ctrl   ] infra sinks enter draining state
+2026-03-25 15:31:44.609568000 [INFO ] [ctrl   ] infra sinks drain complete
+2026-03-25 15:31:44.609574000 [INFO ] [ctrl   ] infra:default async sinks proc end
+2026-03-25 15:31:44.612332000 [INFO ] [ctrl   ] infra:miss async sinks proc end
+2026-03-25 15:31:44.617068000 [INFO ] [ctrl   ] infra:residue async sinks proc end
+2026-03-25 15:31:44.620895000 [INFO ] [ctrl   ] infra:monitor async sinks proc end
+2026-03-25 15:31:44.624972000 [INFO ] [ctrl   ] infra:error async sinks proc end
+2026-03-25 15:31:44.625044000 [INFO ] [ctrl   ] infra group routines end
+2026-03-25 15:31:44.625049000 [INFO ] [ctrl   ] role group Infra(infra) await end!
+2026-03-25 15:31:44.625052000 [INFO ] [ctrl   ] monitor broadcast cmd :Stop(Immediate) 
+2026-03-25 15:31:44.625056000 [INFO ] [ctrl   ] monitor group routines [0] wait... 
+2026-03-25 15:31:44.625091000 [INFO ] [ctrl   ] monitor recv cmd: CtrlCmd::Stop(StopNow)
+2026-03-25 15:31:44.625095000 [INFO ] [ctrl   ] monitor update cmd: CtrlCmd::Stop(StopNow) 
+2026-03-25 15:31:44.625097000 [INFO ] [ctrl   ] routine cmd stop 
+2026-03-25 15:31:44.729188000 [INFO ] [ctrl   ] monitor proc end (total_events=64)
+2026-03-25 15:31:44.729323000 [INFO ] [ctrl   ] monitor group routines end
+2026-03-25 15:31:44.729329000 [INFO ] [ctrl   ] role group Monitor(monitor) await end!
+2026-03-25 15:31:44.729333000 [INFO ] [ctrl   ] all role groups await end!

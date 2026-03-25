@@ -1,0 +1,12 @@
+{ stage: "Sink" name: "sink_stat" target: "all#7@recv" total: 102 success: 102 suc_rate: 100 speed: 0.03411371237458194 beg_time: "2026-03-25 15:00:00.191407" end_time: "2026-03-25 15:00:00.490298" }
+{ stage: "Sink" name: "sink_stat" target: "all#6@recv" total: 177 success: 177 suc_rate: 100 speed: 0.059 beg_time: "2026-03-25 15:00:00.191098" end_time: "2026-03-25 15:00:00.490252" }
+{ stage: "Sink" name: "sink_stat" target: "all#3@recv" total: 191 success: 191 suc_rate: 100 speed: 0.06366666666666668 beg_time: "2026-03-25 15:00:00.190977" end_time: "2026-03-25 15:00:00.490252" }
+{ stage: "Sink" name: "sink_stat" target: "all#4@recv" total: 157 success: 157 suc_rate: 100 speed: 0.052333333333333336 beg_time: "2026-03-25 15:00:00.190934" end_time: "2026-03-25 15:00:00.490312" }
+{ stage: "Sink" name: "sink_stat" target: "all#2@recv" total: 85 success: 85 suc_rate: 100 speed: 0.028333333333333332 beg_time: "2026-03-25 15:00:00.190893" end_time: "2026-03-25 15:00:00.490373" }
+{ stage: "Sink" name: "sink_stat" target: "all#1@recv" total: 150 success: 150 suc_rate: 100 speed: 0.05 beg_time: "2026-03-25 15:00:00.190889" end_time: "2026-03-25 15:00:00.490265" }
+{ stage: "Parse" name: "parse_stat" target: "/nginx//nginx" total: 1000 success: 1000 suc_rate: 100 speed: 0.29940119760479045 beg_time: "2026-03-25 15:00:00.107308" end_time: "2026-03-25 15:00:00.440643" }
+{ stage: "Sink" name: "sink_stat" target: "all#5@recv" total: 40 success: 40 suc_rate: 100 speed: 0.013333333333333334 beg_time: "2026-03-25 15:00:00.191043" end_time: "2026-03-25 15:00:00.490340" }
+{ stage: "Sink" name: "sink_stat" target: "all/main" total: 1000 success: 1000 suc_rate: 100 speed: 0.25 beg_time: "2026-03-25 15:00:00.190892" end_time: "2026-03-25 15:00:00.590741" }
+{ stage: "Sink" name: "sink_stat" target: "all#0@recv" total: 98 success: 98 suc_rate: 100 speed: 0.03266666666666667 beg_time: "2026-03-25 15:00:00.190889" end_time: "2026-03-25 15:00:00.490326" }
+{ stage: "Pick" name: "pick_stat" target: "tcp_1" total: 1000 success: 1000 suc_rate: 100 speed: 0.05524861878453039 beg_time: "2026-03-25 15:00:00.107082" end_time: "2026-03-25 15:00:01.916603" }
+{ stage: "Sink" name: "sink_stat" target: "monitor/[0]" total: 10 success: 10 suc_rate: 100 speed: 0.024390243902439025 beg_time: "2026-03-25 15:00:01.049400" end_time: "2026-03-25 15:00:01.089941" }

@@ -1,0 +1,6 @@
+ ERROR  wparse error
+[50211] sink error sink error : file
+  -> Details: [203] resource error
+  -> Details: Read-only file system (os error 30) - [203] resource error
+detail: [203] resource error
+exit code: 1

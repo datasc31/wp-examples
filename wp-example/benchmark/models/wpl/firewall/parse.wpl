@@ -1,0 +1,9 @@
+package /Firewall/{
+    rule Firewall{
+        (
+          time:timestamp,
+          2*_,
+          kv()| (*kv()\|),
+        )
+    }
+}

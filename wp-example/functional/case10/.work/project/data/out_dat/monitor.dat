@@ -1,0 +1,5 @@
+{ stage: "Pick" name: "pick_stat" target: "tcp_1" total: 129 success: 129 suc_rate: 100 speed: 0.016024844720496895 beg_time: "2026-03-25 15:31:51.463757" end_time: "2026-03-25 15:31:52.268032" }
+{ stage: "Parse" name: "parse_stat" target: "/nginx//nginx" total: 129 success: 129 suc_rate: 100 speed: 0.2866666666666666 beg_time: "2026-03-25 15:31:51.463834" end_time: "2026-03-25 15:31:51.508563" }
+{ stage: "Sink" name: "sink_stat" target: "all#1@recv" total: 128 success: 128 suc_rate: 100 speed: 12.8 beg_time: "2026-03-25 15:31:51.557719" end_time: "2026-03-25 15:31:51.557720" }
+{ stage: "Sink" name: "sink_stat" target: "all/main" total: 129 success: 129 suc_rate: 100 speed: 0.129 beg_time: "2026-03-25 15:31:51.658732" end_time: "2026-03-25 15:31:51.758387" }
+{ stage: "Sink" name: "sink_stat" target: "all#0@recv" total: 1 success: 1 suc_rate: 100 speed: 0.1 beg_time: "2026-03-25 15:31:51.557717" end_time: "2026-03-25 15:31:51.557718" }

@@ -1,0 +1,10 @@
+{ stage: "Parse" name: "parse_stat" target: "/nginx//nginx" total: 33 success: 33 suc_rate: 100 speed: 0.075 beg_time: "2026-03-25 15:02:20.095425" end_time: "2026-03-25 15:02:20.139328" }
+{ stage: "Parse" name: "parse_stat" target: "/Firewall//Firewall" total: 11 success: 11 suc_rate: 100 speed: 0.025 beg_time: "2026-03-25 15:02:20.095510" end_time: "2026-03-25 15:02:20.139326" }
+{ stage: "Parse" name: "parse_stat" target: "/aws//aws" total: 22 success: 22 suc_rate: 100 speed: 0.05 beg_time: "2026-03-25 15:02:20.095471" end_time: "2026-03-25 15:02:20.139325" }
+{ stage: "Parse" name: "parse_stat" target: "/apt//apt" total: 11 success: 11 suc_rate: 100 speed: 0.025 beg_time: "2026-03-25 15:02:20.095437" end_time: "2026-03-25 15:02:20.139326" }
+{ stage: "Sink" name: "sink_stat" target: "all#0@recv" total: 67 success: 67 suc_rate: 100 speed: 6.7 beg_time: "2026-03-25 15:02:20.188920" end_time: "2026-03-25 15:02:20.188920" }
+{ stage: "Sink" name: "sink_stat" target: "all#1@recv" total: 10 success: 10 suc_rate: 100 speed: 1 beg_time: "2026-03-25 15:02:20.188916" end_time: "2026-03-25 15:02:20.188916" }
+{ stage: "Sink" name: "sink_stat" target: "all/blackhole" total: 77 success: 77 suc_rate: 100 speed: 0.077 beg_time: "2026-03-25 15:02:20.289337" end_time: "2026-03-25 15:02:20.388607" }
+{ stage: "Sink" name: "sink_stat" target: "monitor/monitor_output" total: 7 success: 7 suc_rate: 100 speed: 0.007291666666666667 beg_time: "2026-03-25 15:02:20.893120" end_time: "2026-03-25 15:02:20.988416" }
+{ stage: "Pick" name: "pick_stat" target: "tcp_1" total: 77 success: 77 suc_rate: 100 speed: 0.004256495301271421 beg_time: "2026-03-25 15:02:20.095348" end_time: "2026-03-25 15:02:21.903828" }
+{ stage: "Sink" name: "sink_stat" target: "monitor/monitor_output" total: 1 success: 1 suc_rate: 100 speed: 0.0010526315789473684 beg_time: "2026-03-25 15:02:21.895023" end_time: "2026-03-25 15:02:21.989453" }
