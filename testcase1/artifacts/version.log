@@ -1,5 +1,0 @@
-wparse 0.21.1
-tag:v0.21.1-alpha
-commit_hash:6e69b74c
-build_time:2026-03-24 09:56:00 +00:00
-build_env:rustc 1.94.0 (4a4ef493e 2026-03-02),stable-aarch64-apple-darwin

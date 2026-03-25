@@ -1,5 +1,0 @@
-binary=/Users/dy_xuyuhao/bin/wparse
-help_log=/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/testcase1/artifacts/help.log
-version_log=/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/testcase1/artifacts/version.log
-which_log=/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/testcase1/artifacts/which.log
-ls_log=/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/testcase1/artifacts/ls.log

@@ -1,5 +1,0 @@
-
-thread 'main' (351799) panicked at /Users/runner/.cargo/git/checkouts/wp-motor-6e323801d9d4c095/de37943/crates/wp-proj/src/project/warp.rs:65:18:
-load engine config: StructError { imp: StructErrorImpl { reason: Other("TOML parse error at line 66, column 13\n   |\n66 | [broken_conf\n   |             ^\nunclosed table, expected `]`\n"), detail: None, position: None, context: [OperationContext { context: CallContext { items: [("from path", "/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/wp-example/functional/case02/.work/project/./conf/wparse.toml")] }, result: Fail, exit_log: true, mod_path: "orion_error::core::context", target: Some("load object from toml file with env") }] } }
-note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
-/Users/dy_xuyuhao/Desktop/麒麟银河&统信/testcase/testcase2/../wp-example/functional/case02/run.sh: line 15: 21834 Abort trap: 6           wproj check

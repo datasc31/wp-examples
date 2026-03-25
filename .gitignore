@@ -1,1 +1,27 @@
-benchmark/vector_transform/
+# Local repository metadata
+.git/
+
+# Runtime outputs from testcase wrappers
+**/artifacts/
+**/.work/
+**/.run/
+**/tmp/
+**/data/out_dat/
+**/data/logs/
+**/data/rescue/
+
+# Common generated files
+*.log
+*.pid
+*.out
+*.err
+*.stackdump
+
+# macOS / editor noise
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+.vscode/
+.idea/
