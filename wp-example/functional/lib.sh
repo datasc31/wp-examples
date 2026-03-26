@@ -9,7 +9,16 @@ source "$WP_EXAMPLE_ROOT/script/common.sh"
 
 functional_init() {
   parse_profile "release"
-  build_and_setup_path
+
+  # In packaged testcase environments, binaries may already be in PATH
+  # and SCRIPT_DIR from common.sh may not have been initialized yet.
+  if command -v wparse >/dev/null 2>&1 && command -v wproj >/dev/null 2>&1; then
+    echo "Using executables from current PATH"
+  else
+    init_script_dir
+    build_and_setup_path
+  fi
+
   verify_commands wparse wproj
 }
 
