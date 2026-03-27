@@ -8,7 +8,7 @@ functional_prepare_project "$CASE_DIR" "file_blackhole"
 functional_reset_project
 functional_write_file_source_single "gen.dat"
 functional_copy_sample "nginx" "gen.dat"
-functional_write_business_bad_output "/root/warpparse-out" "denied.json"
+functional_write_business_bad_output "/proc/warpparse-out" "denied.json"
 set +e
 functional_batch "nginx" "denied.log"
 bad_rc=$?
